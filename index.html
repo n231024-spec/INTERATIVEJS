@@ -4,193 +4,431 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Canteen</title>
+
     <link rel="stylesheet" href="style1.css">
     <script src="script1.js" defer></script>
 </head>
+
 <body>
 
+<!-- HEADER -->
 <header>
-    <h2>🍽️ Campus Canteen</h2>
+    <h2>🍴 Campus Canteen</h2>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#variables">Variables</a>
         <a href="#functions">Functions</a>
         <a href="#events">Events</a>
-        <a href="#triggers">Triggers</a>
+        <a href="#triggers">Event Triggers</a>
         <a href="#popups">Popups</a>
         <a href="#menu">Food Menu</a>
     </nav>
 </header>
 
+<!-- HOME SECTION -->
 <section class="hero" id="home">
-    <h1>Welcome to Campus Canteen</h1>
-    <p>Fresh Food, Happy Campus!</p>
-    <a href="#menu" class="btn">Explore Menu</a>
-</section>
 
-<section id="variables">
-    <h2>JavaScript Variables & Scope</h2>
-    <p>Demonstration of var, let, const and different scopes.</p>
-    <button id="scopeBtn">Explore Variable Scope</button>
-    <pre id="scopeOutput"></pre>
-</section>
+    <div class="hero-content">
+        <h1>Welcome to Campus Canteen</h1>
 
-<section id="functions">
-    <h2>JavaScript Functions</h2>
+        <p>Enjoy delicious food at affordable prices!</p>
 
-    <button id="declarationBtn">Function Declaration</button>
-    <p id="declarationResult"></p>
-
-    <button id="expressionBtn">Function Expression</button>
-    <p id="expressionResult"></p>
-
-    <button id="arrowBtn">Arrow Function</button>
-    <p id="arrowResult"></p>
-
-    <button id="anonymousBtn">Anonymous Function</button>
-    <p id="anonymousResult"></p>
-
-    <button id="iifeBtn">IIFE</button>
-    <p id="iifeResult"></p>
-
-    <button id="parameterBtn">Parameters and Return</button>
-    <p id="parameterResult"></p>
-</section>
-
-<section id="events">
-    <h2>JavaScript Events</h2>
-
-    <h3>Mouse Events</h3>
-    <div id="mouseTarget">
-        Move mouse here and double-click!
+        <a href="#menu" class="btn">Explore Food Menu</a>
     </div>
-    <p id="mouseResult"></p>
 
-    <h3>Keyboard Events</h3>
-    <input type="text" id="keyboardInput"
-           placeholder="Press any key">
-    <p id="keyboardResult"></p>
-
-    <h3>Form Events</h3>
-    <form id="demoForm">
-        <input type="text" id="demoName"
-               placeholder="Enter your name">
-        <input type="number" id="demoQuantity"
-               value="1" min="1">
-        <button type="submit">Submit</button>
-    </form>
-    <p id="formResult"></p>
 </section>
 
+<!-- MODULE 1: VARIABLES AND SCOPE -->
+<section id="variables">
+
+    <h2>Module 1: Variables and Scope</h2>
+
+    <div class="demo-card">
+
+        <p>Click the button to understand JavaScript variables and scope.</p>
+
+        <button id="scopeBtn">Explore Variables</button>
+
+        <p id="scopeOutput"></p>
+
+    </div>
+
+</section>
+
+<!-- MODULE 2: FUNCTIONS -->
+<section id="functions">
+
+    <h2>Module 2: JavaScript Functions</h2>
+
+    <div class="demo-grid">
+
+        <div class="demo-card">
+            <h3>Function Declaration</h3>
+            <button id="declarationBtn">Run</button>
+            <p id="declarationResult"></p>
+        </div>
+
+        <div class="demo-card">
+            <h3>Function Expression</h3>
+            <button id="expressionBtn">Run</button>
+            <p id="expressionResult"></p>
+        </div>
+
+        <div class="demo-card">
+            <h3>Arrow Function</h3>
+            <button id="arrowBtn">Run</button>
+            <p id="arrowResult"></p>
+        </div>
+
+        <div class="demo-card">
+            <h3>Anonymous Function</h3>
+            <button id="anonymousBtn">Run</button>
+            <p id="anonymousResult"></p>
+        </div>
+
+        <div class="demo-card">
+            <h3>IIFE Function</h3>
+            <button id="iifeBtn">Run</button>
+            <p id="iifeResult">
+                IIFE runs automatically when the page loads.
+            </p>
+        </div>
+
+        <div class="demo-card">
+            <h3>Parameters and Return</h3>
+            <button id="parameterBtn">Calculate Total</button>
+            <p id="parameterResult"></p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MODULE 3: EVENTS -->
+<section id="events">
+
+    <h2>Module 3: JavaScript Events</h2>
+
+    <div class="demo-grid">
+
+        <div class="demo-card">
+
+            <h3>Mouse Events</h3>
+
+            <div id="mouseTarget" class="mouse-box">
+                Move your mouse or click here
+            </div>
+
+            <p id="mouseResult">Waiting for mouse event...</p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>Keyboard Events</h3>
+
+            <input
+                type="text"
+                id="keyboardInput"
+                placeholder="Type something here">
+
+            <p id="keyboardResult">Waiting for keyboard input...</p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>Form Events</h3>
+
+            <form id="demoForm">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p id="formResult"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MODULE 4: EVENT TRIGGERS -->
 <section id="triggers">
-    <h2>Event Triggers and Handling</h2>
 
-    <button onclick="inlineMessage()">Inline Event</button>
-    <p id="inlineResult"></p>
+    <h2>Module 4: Event Triggers and Event Handling</h2>
 
-    <button id="domPropertyBtn">DOM Event Property</button>
-    <p id="domPropertyResult"></p>
+    <div class="demo-grid">
 
-    <button id="listenerBtn">Add Event Listener</button>
-    <p id="listenerResult"></p>
+        <div class="demo-card">
 
-    <button id="removeDemoBtn">Run Listener</button>
-    <button id="removeListenerBtn">Remove Listener</button>
-    <p id="removeResult"></p>
+            <h3>Inline Event Handler</h3>
 
-    <button id="realAddBtn">Add Test Item</button>
-    <button id="autoAddBtn">Auto Add to Cart</button>
-    <button id="dispatchBtn">Dispatch Event</button>
-    <p id="triggerResult"></p>
+            <button onclick="inlineMessage()">Click Me</button>
 
-    <button id="customEventBtn">Generate Custom Event</button>
-    <p id="customEventResult"></p>
+            <p id="inlineResult"></p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>DOM Event Property</h3>
+
+            <button id="domBtn">Click Me</button>
+
+            <p id="domResult"></p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>addEventListener()</h3>
+
+            <button id="listenerBtn">Add Event</button>
+
+            <p id="listenerResult"></p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>removeEventListener()</h3>
+
+            <button id="removeBtn">Remove Event</button>
+
+            <p id="removeResult"></p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>click() Method</h3>
+
+            <button id="realAddBtn">
+                Add Fried Rice to Cart
+            </button>
+
+            <button id="autoAddBtn">
+                Trigger Click Automatically
+            </button>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>dispatchEvent() and CustomEvent</h3>
+
+            <button id="dispatchBtn">
+                Dispatch Custom Event
+            </button>
+
+            <p id="dispatchResult"></p>
+
+        </div>
+
+    </div>
+
 </section>
 
+<!-- MODULE 5: POPUP BOXES -->
 <section id="popups">
-    <h2>JavaScript Popup Boxes</h2>
 
-    <button id="alertBtn">Alert Box</button>
-    <button id="confirmBtn">Confirm Order</button>
-    <p id="confirmResult"></p>
+    <h2>Module 5: JavaScript Popup Boxes</h2>
 
-    <button id="promptBtn">Enter Customer Name</button>
-    <p id="promptResult"></p>
+    <div class="demo-grid">
+
+        <div class="demo-card">
+
+            <h3>Alert Box</h3>
+
+            <button id="alertBtn">Show Alert</button>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>Confirm Box</h3>
+
+            <button id="confirmBtn">Show Confirm</button>
+
+            <p id="confirmResult"></p>
+
+        </div>
+
+        <div class="demo-card">
+
+            <h3>Prompt Box</h3>
+
+            <button id="promptBtn">Show Prompt</button>
+
+            <p id="promptResult"></p>
+
+        </div>
+
+    </div>
+
 </section>
 
+<!-- FOOD MENU -->
 <section id="menu">
-    <h2>Food Menu</h2>
 
-    <input type="search" id="foodSearch"
-           placeholder="Search food items">
+    <h2>Our Food Menu</h2>
 
-    <div class="food-container">
+    <p class="section-description">
+        Choose your favourite food and add it to your cart!
+    </p>
 
+    <input
+        type="text"
+        id="foodSearch"
+        placeholder="Search food items...">
+
+    <div class="food-grid" id="foodGrid">
+
+        <!-- VEG FRIED RICE -->
         <div class="food-card">
-            <div class="food-image">🍚</div>
+
+            <div class="food-emoji">🍚</div>
+
             <h3>Veg Fried Rice</h3>
+
             <p>₹80</p>
+
             <button class="add-food-btn" data-id="1">
                 Add to Cart
             </button>
+
         </div>
 
+        <!-- CHICKEN BIRYANI -->
         <div class="food-card">
-            <div class="food-image">🍗</div>
+
+            <div class="food-emoji">🍗</div>
+
             <h3>Chicken Biryani</h3>
+
             <p>₹150</p>
+
             <button class="add-food-btn" data-id="2">
                 Add to Cart
             </button>
+
         </div>
 
+        <!-- MASALA DOSA -->
         <div class="food-card">
-            <div class="food-image">🥞</div>
+
+            <div class="food-emoji">🥞</div>
+
             <h3>Masala Dosa</h3>
+
             <p>₹60</p>
+
             <button class="add-food-btn" data-id="3">
                 Add to Cart
             </button>
+
         </div>
 
+        <!-- SANDWICH -->
         <div class="food-card">
-            <div class="food-image">🥪</div>
+
+            <div class="food-emoji">🥪</div>
+
             <h3>Sandwich</h3>
+
             <p>₹50</p>
+
             <button class="add-food-btn" data-id="4">
                 Add to Cart
             </button>
+
         </div>
 
+        <!-- FRESH JUICE -->
         <div class="food-card">
-            <div class="food-image">🧃</div>
+
+            <div class="food-emoji">🥤</div>
+
             <h3>Fresh Juice</h3>
+
             <p>₹40</p>
+
             <button class="add-food-btn" data-id="5">
                 Add to Cart
             </button>
+
         </div>
 
     </div>
 
-    <h2>Shopping Cart 🛒</h2>
-    <p id="cartCount">0 items</p>
-    <div id="cartItems">Your cart is empty.</div>
+</section>
 
-    <h3>Bill Details</h3>
-    <p>Subtotal: <span id="subtotal">₹0.00</span></p>
-    <p>GST (5%): <span id="gst">₹0.00</span></p>
-    <p>Discount (10%): <span id="discount">₹0.00</span></p>
-    <h3>Total: <span id="grandTotal">₹0.00</span></h3>
+<!-- SHOPPING CART -->
+<section id="cart-section">
 
-    <button id="clearCartBtn">Clear Cart</button>
-    <button id="placeOrderBtn">Place Order</button>
-    <p id="orderResult"></p>
+    <h2>🛒 Your Shopping Cart</h2>
+
+    <div class="cart-card">
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <hr>
+
+        <div class="bill">
+
+            <p>
+                Subtotal:
+                <span id="subtotal">₹0</span>
+            </p>
+
+            <p>
+                GST (5%):
+                <span id="gst">₹0</span>
+            </p>
+
+            <p>
+                Discount (10%):
+                <span id="discount">₹0</span>
+            </p>
+
+            <h3>
+                Grand Total:
+                <span id="grandTotal">₹0</span>
+            </h3>
+
+        </div>
+
+        <button id="clearCartBtn" class="danger-btn">
+            Clear Cart
+        </button>
+
+        <button id="placeOrderBtn" class="order-btn">
+            Place Order
+        </button>
+
+    </div>
 
 </section>
 
+<!-- FOOTER -->
 <footer>
-    <p>Campus Canteen | JavaScript Lab Task 03</p>
+
+    <p>
+        © 2026 Campus Canteen |
+        Interactive JavaScript Lab Task 03
+    </p>
+
 </footer>
 
 </body>
